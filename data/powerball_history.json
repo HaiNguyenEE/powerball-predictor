@@ -17254,5 +17254,17 @@
     ],
     "powerball": 12,
     "multiplier": 3
+  },
+  {
+    "date": "2026-11-28",
+    "whites": [
+      1,
+      25,
+      38,
+      44,
+      67
+    ],
+    "powerball": 2,
+    "multiplier": 3
   }
 ]
